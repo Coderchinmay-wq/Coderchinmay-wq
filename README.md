@@ -53,7 +53,7 @@ My goal is to bridge the gap between **hardware and intelligent software** — f
 
 ## 🛠️ Tech Stack
 
-**Languages**
+### **Languages**
 
 <p>
   <img src="https://skillicons.dev/icons?i=c,cpp,python,js,html,css&theme=dark" />
@@ -61,7 +61,7 @@ My goal is to bridge the gap between **hardware and intelligent software** — f
   <img src="https://img.shields.io/badge/SystemVerilog-1A1A1A?style=for-the-badge" />
 </p>
 
-**Hardware, FPGA & Embedded**
+### **Hardware, FPGA & Embedded**
 
 <p>
   <img src="https://img.shields.io/badge/Xilinx_Vivado-FF0000?style=for-the-badge&logo=xilinx&logoColor=white" />
@@ -74,7 +74,7 @@ My goal is to bridge the gap between **hardware and intelligent software** — f
   <img src="https://img.shields.io/badge/ARM_LPC2148-0091BD?style=for-the-badge&logo=arm&logoColor=white" />
 </p>
 
-**Tools & Platforms**
+### **Tools & Platforms**
 
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,figma,notion&theme=dark" />
